@@ -1,0 +1,6 @@
+[PROJECTS]
+Count=2
+Project0=..\AIoT_Workshop\New folder\test.mcppi
+Project1=..\AIoT_Workshop\New folder\DriveGuardian.mcppi
+[ActiveProject]
+Index=1

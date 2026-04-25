@@ -1,0 +1,21 @@
+main
+	ADXL_Init
+		I2C1_Init
+		ADXL_WriteReg
+			I2C1_Start
+				I2C1_Is_Idle
+				____DoIFC
+			I2C1_Wr
+				____DoIFC
+			I2C1_Stop
+	ADXL_Read
+		I2C1_Start
+			I2C1_Is_Idle
+			____DoIFC
+		I2C1_Wr
+			____DoIFC
+		I2C1_Repeated_Start
+			____DoIFC
+		I2C1_Rd
+			____DoIFC
+		I2C1_Stop
